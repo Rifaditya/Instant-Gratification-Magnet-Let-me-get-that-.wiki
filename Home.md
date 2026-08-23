@@ -12,10 +12,14 @@ Built firmly upon the **Instant Gratification (IG)** design philosophy, this mod
 
 Choose your targeted Minecraft version to access dedicated, isolated gameplay guides, technical documentation, GameRules tables, and architecture references:
 
-| Minecraft Version | Release Status | Active Version Build | Configuration Engine | Quick Entry Link |
-| :---: | :---: | :---: | :---: | :--- |
-| **Minecraft 26.2** | 🟢 Active Modern | `1.3.9+26.2` | YACL v3 + ModMenu | [[👉 Enter MC 26.2 Wiki Portal|26.2-Home]] |
-| **Minecraft 26.1.2** | 🟢 Modern Anchor | `1.1.2+26.1.2` | Cloth Config + ModMenu | [[👉 Enter MC 26.1.2 Wiki Portal|26.1.2-Home]] |
+| Minecraft Version | Release Status | Active Version Build | Configuration Engine | Portal Link |
+| :---: | :---: | :---: | :---: | :---: |
+| **Minecraft 26.2** | 🟢 Active Modern | `1.3.9+26.2` | YACL v3 + ModMenu | [[26.2-Home]] |
+| **Minecraft 26.1.2** | 🟢 Modern Anchor | `1.1.2+26.1.2` | Cloth Config + ModMenu | [[26.1.2-Home]] |
+
+### 🚀 Direct Version Portals:
+* 📦 **Minecraft 26.2**: [[👉 Enter Minecraft 26.2 Documentation Portal|26.2-Home]]
+* 📦 **Minecraft 26.1.2**: [[👉 Enter Minecraft 26.1.2 Documentation Portal|26.1.2-Home]]
 
 For an in-depth breakdown of toolchains, dependency matrices, archive storage locations, and backwards compatibility, see [[Version-Compatibility]].
 
